@@ -19,6 +19,7 @@ Before implementing a feature: first questions until scope and behaviour are una
     4. Array shapes / generics that the language's types cannot express. => Docblock
 - Existing comments stay, unless they are neither necessary under the rules above nor a marker (`TODO`, `NOTE`, …) or tool directive.
 - `*_id` is always an internal FK. Any other reference uses `*_ref`.
+- Generated keys and secrets match `^[A-Za-z0-9_]+$` unless prescribed otherwise.
 - Prefer a DTO over an array when the structure is stable.
 
 ## i18n
