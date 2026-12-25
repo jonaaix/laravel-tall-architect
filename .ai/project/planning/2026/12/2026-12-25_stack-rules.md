@@ -8,7 +8,8 @@ The rules fit projects on any interface stack: Inertia or Filament, with any UI 
 - [x] Put the UI library rules and the Cape UI recommendation into `design-system`.
 - [x] Dissolve `building-blocks`.
 - [x] Release (1.7.0).
-- [ ] Drop the overrides against Filament and Islands from the project rules of `laravel-playground-starter`, `market-scraper-service` and `ims-auto-ai`.
+- [x] Drop the override from `laravel-playground-starter`.
+- [ ] Drop the overrides against Filament and Islands from the project rules of `market-scraper-service` and `ims-auto-ai`.
 
 # State
 
