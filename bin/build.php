@@ -16,7 +16,7 @@ $separator = "\n\n---\n\n";
 
 $variants = [
    'laravel' => [],
-   'generic' => ['laravel-architect', 'building-blocks'],
+   'generic' => ['laravel-architect'],
 ];
 
 function removeDirectory(string $path): void

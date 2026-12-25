@@ -14,7 +14,7 @@ One command builds ready-to-copy agent files with every guideline enabled, in tw
 
 # Decisions
 
-- `design-system` belongs to both variants: apart from three islands/Filament passages it only assumes Tailwind. Those passages moved to the Laravel layer.
+- `design-system` belongs to both variants: it only assumes Tailwind and leaves the UI library to the project.
 - The Laravel layer is named `laravel-architect`, the user's choice over `laravel-stack`. No project uses its env flag or a published config, so the rename breaks nothing.
 
 - Skills ship with both variants so guideline references to them resolve once copied; none of them depends on Laravel.
